@@ -58,7 +58,7 @@ These projects are for research and education. They are not financial advice, an
 | Project | Description | Technology | Status |
 |---|---|---|---|
 | [**Pure S&R Trading System**](https://github.com/mponjo/pure-sr-trading-system) | A strategy audited by an independent second implementation; the study reports that no edge was found | Python, FastAPI | Research complete |
-| [**eFootball Autonomous Player**](https://github.com/mponjo/efootball-autonomous-player) | Study of real-time vision and decisions in a football game, with honest results and clear usage warnings | Python, OpenCV | Experimental |
+| [**Football Autonomous Player**](https://github.com/mponjo/football-autonomous-player) | Study of real-time vision and decisions in a football game. NB: the game pictures are not included, so it cannot play straight after a download | Python, OpenCV | Experimental |
 
 ## How I Work
 
